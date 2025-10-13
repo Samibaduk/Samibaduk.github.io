@@ -1,87 +1,171 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CV — Ваше Имя</title>
-<link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
---bg:#0f1724; /* dark navy */
---card:#0b1220;
---accent:#7c3aed; /* violet */
---muted:#9aa4b2;
---glass: rgba(255,255,255,0.03);
-color-scheme: dark;
-}
-*{box-sizing:border-box}
-html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,var(--bg),#071025);color:#e6eef8}
-.container{max-width:1000px;margin:36px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;/* box-shadow removed */display:grid;grid-template-columns: 300px 1fr;gap:24px}
-/* Left column */
-.left{padding:20px;background:linear-gradient(180deg,var(--card), rgba(255,255,255,0.01));border-radius:12px}
-.photo{width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:block}
-h1{font-size:1.45rem;margin:12px 0 2px}
-h2{font-size:0.9rem;margin:6px 0;color:var(--muted);font-weight:600}
-.role{color:var(--muted);font-weight:500}
-.contact{margin-top:14px}
-.contact p{margin:8px 0;font-size:0.9rem;color:#cfe6ff}
-.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);font-weight:600;margin:6px 6px 6px 0;color:var(--muted);font-size:0.85rem}
-.skills{margin-top:12px}
-.skill{margin:8px 0}
-.bar{height:8px;border-radius:999px;background:rgba(255,255,255,0.06);overflow:hidden}
-.bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#06b6d4)}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CV — Подвысоцкий Константин</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --accent:#7c3aed; /* violet */
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.03);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,var(--bg),#071025);color:#e6eef8}
+    .container{max-width:1000px;margin:36px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;/* box-shadow removed */display:grid;grid-template-columns: 300px 1fr;gap:24px}
+    /* Left column */
+    .left{padding:20px;background:linear-gradient(180deg,var(--card), rgba(255,255,255,0.01));border-radius:12px}
+    .photo{width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:block}
+    h1{font-size:1.45rem;margin:12px 0 2px}
+    h2{font-size:0.9rem;margin:6px 0;color:var(--muted);font-weight:600}
+    .role{color:var(--muted);font-weight:500}
+    .contact{margin-top:14px}
+    .contact p{margin:8px 0;font-size:0.9rem;color:#cfe6ff}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);font-weight:600;margin:6px 6px 6px 0;color:var(--muted);font-size:0.85rem}
+    .skills{margin-top:12px}
+    .skill{margin:8px 0}
+    .bar{height:8px;border-radius:999px;background:rgba(255,255,255,0.06);overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#06b6d4)}
 
-/* Right column */
-.right{padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border-radius:12px}
-section{margin-bottom:18px}
-.section-title{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.section-title h3{margin:0;font-size:1.02rem}
-.item{padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:0;margin-bottom:10px}
-.item h4{margin:0 0 6px;font-size:1rem}
-.muted{color:var(--muted);font-size:0.92rem}
-.pill{display:inline-block;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:0.82rem;margin-right:8px}
+    /* Right column */
+    .right{padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border-radius:12px}
+    section{margin-bottom:18px}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .section-title h3{margin:0;font-size:1.02rem}
+    .item{padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:0;margin-bottom:10px}
+    .item h4{margin:0 0 6px;font-size:1rem}
+    .muted{color:var(--muted);font-size:0.92rem}
+    .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:0.82rem;margin-right:8px}
 
-/* Top actions */
-.actions{display:flex;gap:10px;justify-content:flex-end}
-.btn{padding:8px 12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;font-weight:700;cursor:pointer}
-.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-weight:600}
+    /* Top actions */
+    .actions{display:flex;gap:10px;justify-content:flex-end}
+    .btn{padding:8px 12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;font-weight:700;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-weight:600}
 
-/* Responsive */
-@media (max-width:880px){.container{grid-template-columns:1fr;padding:18px}.actions{justify-content:flex-start}}
+    /* Responsive */
+    @media (max-width:880px){.container{grid-template-columns:1fr;padding:18px}.actions{justify-content:flex-start}}
 
-/* Print */
-@media print{
-body{background:white;color:black}
-.container{box-shadow:none;background:white}
-.btn,.actions{display:none}
-}
-</style>
+    /* Print */
+    @media print{
+      body{background:white;color:black}
+      .container{box-shadow:none;background:white}
+      .btn,.actions{display:none}
+    }
+  </style>
 </head>
 <body>
-<div class="container">
-<div class="left">
-<img class="photo" src="/mnt/data/ead57da6-569f-452d-ae19-6df16fbc6583.png" alt="Photo">
-<h1 id="name">Ваше Имя Фамилия</h1>
-<div class="role">Frontend / Backend / Full‑stack developer</div>
-<div class="contact">
-<p class="muted">Москва, Россия · +7 900 000-00-00</p>
-<p><a href="#" class="muted">youremail@example.com</a> · <a href="#" class="muted">github.com/username</a></p>
-</div>
+  <div class="container">
+    <div class="left">
+      <img class="photo" src="/mnt/data/ead57da6-569f-452d-ae19-6df16fbc6583.png" alt="Photo">
+      <h1 id="name">Подвысоцкий Константин Дмитриевич</h1>
+      <div class="role">DA/AI/ML</div>
+      <div class="contact">
+        <p class="muted">Санкт-Петербург, Россия · +7 911-852-37-67</p>
+        <p><a href="#" class="muted">kostya.vit.99@mail.ru</a> · <a href="#" class="muted">github.com/Samibaduk</a></p>
+      </div>
+      <div style="margin-top:14px">
+        <div class="tag">Открыт к предложениям</div>
+        <div class="tag">Удалённо / Офис</div>
+      </div>
 
-<div style="margin-top:14px">
-<div class="tag">Открыт к предложениям</div>
-<div class="tag">Удалённо / Офис</div>
-</div>
+      <div class="skills">
+        <h2>Навыки</h2>
+        <div class="skill">
+          <div class="muted">C++, Python, HTML</div>
+          <div class="bar" aria-hidden><i style="width:92%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="muted">Flask, SQL</div>
+          <div class="bar"><i style="width:86%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="muted">PyTorch, PyGame, PyQT</div>
+          <div class="bar"><i style="width:78%"></i></div>
+        </div>
+      </div>
 
-<div class="skills">
-<h2>Навыки</h2>
-<div class="skill">
-<div class="muted">HTML / CSS / JS</div>
-<div class="bar" aria-hidden><i style="width:92%"></i></div>
-</div>
-<div class="skill">
-<div class="muted">React / Vue</div>
-<div class="bar"><i style="width:86%"></i></div>
-</div>
-<div class="skill">
+      <div style="margin-top:16px">
+        <h2>Языки</h2>
+        <p class="muted">Русский — родной</p>
+        <p class="muted">Английский — B2</p>
+      </div>
+
+    </div>
+
+    <div class="right">
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+        <div>
+          <div class="muted">Резюме</div>
+          <p style="margin:6px 0 0;max-width:70ch">Краткое изложение — 2–3 предложения о вас. Что вы делаете, какой опыт и какой вид работы ищете. Замените этот текст на своё реальное резюме.</p>
+        </div>
+        <div class="actions">
+          <button class="btn" onclick="downloadCV()">Скачать PDF</button>
+          <button class="btn ghost" onclick="print()">Печать</button>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-title"><h3>Опыт работы</h3></div>
+        <div class="item">
+          <h4>Senior Frontend Developer — Компания ABC</h4>
+          <div class="muted">Июнь 2021 — настоящее время · Москва</div>
+          <p style="margin-top:8px">Краткое описание обязанностей и достижений. Перечислите ключевые технологии и то, чего добились (улучшили скорость, внедрили CI/CD, увеличили конверсию и т.д.).</p>
+          <div style="margin-top:8px">
+            <span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Jest</span>
+          </div>
+        </div>
+
+        <div class="item">
+          <h4>Frontend Developer — Компания XYZ</h4>
+          <div class="muted">Янв 2018 — Май 2021 · Удалённо</div>
+          <p style="margin-top:8px">Краткое описание ролей. Проект: построили модульную систему компонентов, внедрили accessibility-улучшения.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-title"><h3>Образование</h3></div>
+        <div class="item">
+          <h4>Студент НИУ ВШЭ СПБ - Прикладной анализ данных и искусственный интеллект</h4>
+          <div class="muted">2025-2029</div>
+          <p style="margin-top:8px">Окончил с отличием Лицей Академии Яндекс</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-title"><h3>Проекты</h3></div>
+        <div class="item">
+          <h4>WEB-проект на Flask</h4>
+          <p style="margin-top:8px">github.com/Egor137-YaJ/EduCred_YANDEX_MYWEB</p>
+        </div>
+
+        <div class="item">
+          <h4>Проект с Олимпиады DANO</h4>
+          <p style="margin-top:8px">github.com/Samibaduk/DANOproject2025</p>
+        </div>
+      </section>
+
+      <footer style="margin-top:16px;padding-top:10px;font-size:0.9rem;color:var(--muted);border-top:1px solid rgba(255,255,255,0.08)">
+        Последнее обновление: <span id="updated">—</span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Устанавливаем дату обновления
+    document.getElementById('updated').textContent = new Date().toLocaleDateString('ru-RU');
+
+    // Простой генератор PDF (попытка сохранить как PDF через печать браузера).
+    function downloadCV(){
+      // Открываем окно печати — пользователь может сохранить в PDF
+      window.print();
+    }
+
+    // Пользователь может заменить тестовые данные через реального редактирования DOM или сохранить файл и открыть в редакторе.
+  </script>
+</body>
+</html>
